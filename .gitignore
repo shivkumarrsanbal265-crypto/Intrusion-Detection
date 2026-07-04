@@ -1,0 +1,34 @@
+# Compiled class files
+*.class
+bin/
+classes/
+out/
+
+# IDE files
+.idea/
+*.iml
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Node.js
+node_modules/
+
+# React build
+build/
+
+# Java
+*.class
+
+# IDE files
+.vscode/
+.idea/
+*.iml
+
+# Environment files
+.env
+
+# OS files
+Thumbs.db
+.DS_Store
